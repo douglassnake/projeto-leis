@@ -34,16 +34,41 @@
     {
       "ano": 2026,
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm",
-      "registros": 234
+      "registros": 237
     }
   ],
   "falhas": [],
-  "consultado_em": "2026-11-29T17:56:08.427344+00:00",
+  "consultado_em": "2026-11-30T22:40:33.252575+00:00",
   "tipo": "descoberta_de_referencias",
   "aviso": "Links descobertos não comprovam publicação, ementa, texto integral ou vigência.",
-  "total": 1583,
-  "novos_desde_ultima_consulta": [],
+  "total": 1586,
+  "novos_desde_ultima_consulta": [
+    "L-15556-2026",
+    "L-15557-2026",
+    "L-15558-2026"
+  ],
   "leis": [
+    {
+      "id": "L-15558-2026",
+      "numero": 15558,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15558.htm",
+      "rotulo": "Lei nº 15.558"
+    },
+    {
+      "id": "L-15557-2026",
+      "numero": 15557,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15557.htm",
+      "rotulo": "Lei nº 15.557"
+    },
+    {
+      "id": "L-15556-2026",
+      "numero": 15556,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15556.htm",
+      "rotulo": "Lei nº 15.556"
+    },
     {
       "id": "L-15555-2026",
       "numero": 15555,
