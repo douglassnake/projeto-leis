@@ -1,13 +1,13 @@
 {
   "tipo": "extracao_experimental_de_texto",
   "aviso": "Texto extraído automaticamente para localização; estrutura, integridade, redação e vigência NÃO validadas. Confira fonte oficial.",
-  "gerado_em": "2026-11-23T22:14:14.462205+00:00",
+  "gerado_em": "2026-11-30T23:41:41.464437+00:00",
   "falhas": [],
   "normas": [
     {
       "lei_id": "L-10406-2002",
       "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
-      "extraido_em": "2026-11-23T22:14:08.829991+00:00",
+      "extraido_em": "2026-11-30T23:41:37.037014+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -2398,7 +2398,7 @@
     {
       "lei_id": "L-12527-2011",
       "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
-      "extraido_em": "2026-11-23T22:14:06.195923+00:00",
+      "extraido_em": "2026-11-30T23:41:35.057891+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -2597,7 +2597,7 @@
     {
       "lei_id": "L-13105-2015",
       "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
-      "extraido_em": "2026-11-23T22:14:12.725374+00:00",
+      "extraido_em": "2026-11-30T23:41:40.550679+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -4736,7 +4736,7 @@
     {
       "lei_id": "L-13709-2018",
       "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
-      "extraido_em": "2026-11-23T22:14:05.087550+00:00",
+      "extraido_em": "2026-11-30T23:41:34.308220+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -4999,7 +4999,7 @@
     {
       "lei_id": "L-14133-2021",
       "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
-      "extraido_em": "2026-11-23T22:14:00.585499+00:00",
+      "extraido_em": "2026-11-30T23:41:30.982692+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -5082,7 +5082,7 @@
     {
       "lei_id": "L-8078-1990",
       "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
-      "extraido_em": "2026-11-23T22:14:14.462183+00:00",
+      "extraido_em": "2026-11-30T23:41:41.464413+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -5537,7 +5537,7 @@
     {
       "lei_id": "L-8666-1993",
       "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8666cons.htm",
-      "extraido_em": "2026-11-23T22:14:03.418028+00:00",
+      "extraido_em": "2026-11-30T23:41:33.114426+00:00",
       "artigos": [
         {
           "artigo": 37,
