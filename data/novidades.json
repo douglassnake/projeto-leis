@@ -17,6 +17,11 @@
       "registros": 228
     },
     {
+      "ano": 2023,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/_leis2023.htm",
+      "registros": 275
+    },
+    {
       "ano": 2024,
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/_leis2024.htm",
       "registros": 291
@@ -32,13 +37,8 @@
       "registros": 259
     }
   ],
-  "falhas": [
-    {
-      "ano": 2023,
-      "erro": "URLError"
-    }
-  ],
-  "consultado_em": "2026-12-13T01:15:41.459098+00:00",
+  "falhas": [],
+  "consultado_em": "2026-12-14T01:03:15.114373+00:00",
   "tipo": "descoberta_de_referencias",
   "aviso": "Links descobertos não comprovam publicação, ementa, texto integral ou vigência.",
   "total": 1608,
