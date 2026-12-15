@@ -34,16 +34,25 @@
     {
       "ano": 2026,
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm",
-      "registros": 259
+      "registros": 260
     }
   ],
   "falhas": [],
-  "consultado_em": "2026-12-14T01:03:15.114373+00:00",
+  "consultado_em": "2026-12-15T06:45:31.608770+00:00",
   "tipo": "descoberta_de_referencias",
   "aviso": "Links descobertos não comprovam publicação, ementa, texto integral ou vigência.",
-  "total": 1608,
-  "novos_desde_ultima_consulta": [],
+  "total": 1609,
+  "novos_desde_ultima_consulta": [
+    "L-15581-2026"
+  ],
   "leis": [
+    {
+      "id": "L-15581-2026",
+      "numero": 15581,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15581.htm",
+      "rotulo": "Lei nº 15.581"
+    },
     {
       "id": "L-15580-2026",
       "numero": 15580,
