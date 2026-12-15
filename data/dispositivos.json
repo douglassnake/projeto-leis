@@ -1,13 +1,13 @@
 {
   "tipo": "extracao_experimental_de_texto",
   "aviso": "Texto extraído automaticamente para localização; estrutura, integridade, redação e vigência NÃO validadas. Confira fonte oficial.",
-  "gerado_em": "2026-12-08T00:03:19.278591+00:00",
+  "gerado_em": "2026-12-15T07:57:51.346650+00:00",
   "falhas": [],
   "normas": [
     {
       "lei_id": "L-10406-2002",
       "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
-      "extraido_em": "2026-12-08T00:03:14.918336+00:00",
+      "extraido_em": "2026-12-15T07:57:47.493772+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -831,7 +831,7 @@
         },
         {
           "artigo": 206,
-          "texto": "Art. 206. Prescreve:\n§ 1\no\nEm um ano:\nI - a pretensão dos hospedeiros ou fornecedores de víveres destinados a consumo no\npróprio estabelecimento, para o pagamento da hospedagem ou dos alimentos;\nII -\n(Revogado pela Lei nº\n15.040, de 2024)\nVigência\nIII - a pretensão dos tabeliães, auxiliares da justiça, serventuários judiciais,\nárbitros e peritos, pela percepção de emolumentos, custas e honorários;\nIV - a pretensão contra os peritos, pela avaliação dos bens que entraram para a\nformação do capital de sociedade anônima, contado da publicação da ata da assembléia\nque aprovar o laudo;\nV - a pretensão dos credores não pagos contra os sócios ou acionistas e os\nliquidantes, contado o prazo da publicação da ata de encerramento da liquidação da\nsociedade.\n§ 2\no\nEm dois anos, a pretensão para haver prestações alimentares,\na partir da data em que se vencerem.\n§ 3\no\nEm três anos:\nI - a pretensão relativa a aluguéis de prédios urbanos ou rústicos;\nII - a pretensão para receber prestações vencidas de rendas temporárias ou\nvitalícias;\nIII - a pretensão para haver juros, dividendos ou quaisquer prestações acessórias,\npagáveis, em períodos não maiores de um ano, com capitalização ou sem ela;\nIV - a pretensão de ressarcimento de enriquecimento sem causa;\nV - a pretensão de reparação civil;\nVI - a pretensão de restituição dos lucros ou dividendos recebidos de má-fé,\ncorrendo o prazo da data em que foi deliberada a distribuição;\nVII - a pretensão contra as pessoas em seguida indicadas por violação da lei ou do\nestatuto, contado o prazo:\na) para os fundadores, da publicação dos atos constitutivos da sociedade anônima;\nb) para os administradores, ou fiscais, da apresentação, aos sócios, do balanço\nreferente ao exercício em que a violação tenha sido praticada, ou da reunião ou\nassembléia geral que dela deva tomar conhecimento;\nc) para os liquidantes, da primeira assembléia semestral posterior à violação;\nVIII - a pretensão para haver o pagamento de título de crédito, a contar do\nvencimento, ressalvadas as disposições de lei especial;\nIX - a pretensão do beneficiário contra o segurador, e a do terceiro prejudicado, no\ncaso de seguro de responsabilidade civil obrigatório.\n§ 4º\nEm quatro anos, a pretensão relativa à tutela, a contar da\ndata da aprovação das contas.\n§ 5º\nEm cinco anos:\nI - a pretensão de cobrança de dívidas líquidas constantes de instrumento público\nou particular;\nII - a pretensão dos profissionais liberais em geral, procuradores judiciais,\ncuradores e professores pelos seus honorários, contado o prazo da conclusão dos\nserviços, da cessação dos respectivos contratos ou mandato;\nIII - a pretensão do vencedor para haver do vencido o que despendeu em juízo."
+          "texto": "Art. 206. Prescreve:\n§ 1\no\nEm um ano:\nI - a pretensão dos hospedeiros ou fornecedores de víveres destinados a consumo no\npróprio estabelecimento, para o pagamento da hospedagem ou dos alimentos;\nII -\n(Revogado pela Lei nº\n15.040, de 2024)\nVigência\nIII - a pretensão dos tabeliães, auxiliares da justiça, serventuários judiciais,\nárbitros e peritos, pela percepção de emolumentos, custas e honorários;\nIV - a pretensão contra os peritos, pela avaliação dos bens que entraram para a\nformação do capital de sociedade anônima, contado da publicação da ata da assembléia\nque aprovar o laudo;\nV - a pretensão dos credores não pagos contra os sócios ou acionistas e os\nliquidantes, contado o prazo da publicação da ata de encerramento da liquidação da\nsociedade.\n§ 2\no\nEm dois anos, a pretensão para haver prestações alimentares,\na partir da data em que se vencerem.\n§ 3\no\nEm três anos:\nI - a pretensão relativa a aluguéis de prédios urbanos ou rústicos;\nII - a pretensão para receber prestações vencidas de rendas temporárias ou\nvitalícias;\nIII - a pretensão para haver juros, dividendos ou quaisquer prestações acessórias,\npagáveis, em períodos não maiores de um ano, com capitalização ou sem ela;\nIV - a pretensão de ressarcimento de enriquecimento sem causa;\nV - a pretensão de reparação civil;\nVI - a pretensão de restituição dos lucros ou dividendos recebidos de má-fé,\ncorrendo o prazo da data em que foi deliberada a distribuição;\nVII - a pretensão contra as pessoas em seguida indicadas por violação da lei ou do\nestatuto, contado o prazo:\na) para os fundadores, da publicação dos atos constitutivos da sociedade anônima;\nb) para os administradores, ou fiscais, da apresentação, aos sócios, do balanço\nreferente ao exercício em que a violação tenha sido praticada, ou da reunião ou\nassembléia geral que dela deva tomar conhecimento;\nc) para os liquidantes, da primeira assembléia semestral posterior à violação;\nVIII - a pretensão para haver o pagamento de título de crédito, a contar do\nvencimento, ressalvadas as disposições de lei especial;\nIX - a pretensão do beneficiário contra o segurador, e a do terceiro prejudicado, no\ncaso de seguro de responsabilidade civil obrigatório.\n§ 4º\nEm quatro anos, a pretensão relativa à tutela, a contar da\ndata da aprovação das contas.\n§ 5º\nEm cinco anos:\nI - a pretensão de cobrança de dívidas líquidas constantes de instrumento público\nou particular;\nII - a pretensão dos profissionais liberais em geral, procuradores judiciais,\ncuradores e professores pelos seus honorários, contado o prazo da conclusão dos\nserviços, da cessação dos respectivos contratos ou mandato;\nIII - a pretensão do vencedor para haver do vencido o que despendeu em juízo.\n§ 6º\nEm 20 (vinte) anos, a pretensão de reparação civil de crianças e\nadolescentes vítimas de crimes contra a dignidade sexual previstos no\nDecreto-Lei nº 2.848, de 7 de\ndezembro de 1940 (Código Penal), na Lei nº 8.069,\nde 13 de julho de 1990 (Estatuto da Criança e do Adolescente), ou em\nlegislação especial, contado o prazo prescricional a partir da data em que a\nvítima completar 18 (dezoito) anos.\n(Incluído pela Lei nº\n15.579, de 2026)"
         },
         {
           "artigo": 921,
@@ -2398,7 +2398,7 @@
     {
       "lei_id": "L-12527-2011",
       "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
-      "extraido_em": "2026-12-08T00:03:12.736417+00:00",
+      "extraido_em": "2026-12-15T07:57:45.448746+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -2597,7 +2597,7 @@
     {
       "lei_id": "L-13105-2015",
       "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
-      "extraido_em": "2026-12-08T00:03:18.309406+00:00",
+      "extraido_em": "2026-12-15T07:57:50.446334+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -4736,7 +4736,7 @@
     {
       "lei_id": "L-13709-2018",
       "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
-      "extraido_em": "2026-12-08T00:03:11.920567+00:00",
+      "extraido_em": "2026-12-15T07:57:44.526315+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -4999,7 +4999,7 @@
     {
       "lei_id": "L-14133-2021",
       "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
-      "extraido_em": "2026-12-08T00:03:08.585929+00:00",
+      "extraido_em": "2026-12-15T07:57:41.028232+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -5082,7 +5082,7 @@
     {
       "lei_id": "L-8078-1990",
       "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
-      "extraido_em": "2026-12-08T00:03:19.278565+00:00",
+      "extraido_em": "2026-12-15T07:57:51.346626+00:00",
       "artigos": [
         {
           "artigo": 1,
@@ -5537,7 +5537,7 @@
     {
       "lei_id": "L-8666-1993",
       "fonte": "https://www.planalto.gov.br/ccivil_03/leis/l8666cons.htm",
-      "extraido_em": "2026-12-08T00:03:10.431448+00:00",
+      "extraido_em": "2026-12-15T07:57:43.123957+00:00",
       "artigos": [
         {
           "artigo": 37,

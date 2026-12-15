@@ -1,7 +1,7 @@
 {
   "tipo": "monitoramento_de_diferencas_tecnicas",
   "aviso": "Diferença textual NÃO comprova alteração legal. Ausência de artigo NÃO comprova revogação.",
-  "comparado_em": "2026-12-08T00:03:19.332187+00:00",
+  "comparado_em": "2026-12-15T07:57:51.416708+00:00",
   "artigos_monitorados": 1498,
   "assinaturas": {
     "L-10406-2002:art:1": "5b530cef39ce851320c6555cb354b1a087af2b621c34f3eb465156acf59f5e45",
@@ -209,7 +209,7 @@
     "L-10406-2002:art:203": "7b94567fb9c0aeb458b103a84ff8c80dd9f2b0d979e24ad067280998b09e9373",
     "L-10406-2002:art:204": "d7821963aece49fed632f22a5e9ea58e8a106183b334b515d2daf611e4f65683",
     "L-10406-2002:art:205": "2b72a0fbabe44f20e84c4c71aff13323d70f055e1f6ae0477177e8eb4c4e2163",
-    "L-10406-2002:art:206": "ed39aa035a62174f95fd721642d41f55ad9fe3aba32379fb10b9450171d2ef33",
+    "L-10406-2002:art:206": "c9af0518bd1abcfe5625cb1cf8c824de3fe98f08e4444cd7091a46b9cca82f90",
     "L-10406-2002:art:921": "d8a117dca9a2c7940987db286a48264fa99a81433f6e0fff0fc4f93c9338e619",
     "L-10406-2002:art:207": "214ea2c15f947e6b2a03e985f1da4d68312fc868196f46c9a64de118e56abeb5",
     "L-10406-2002:art:208": "61df7fbb1fde0334a2847d829195a1b9932af3c66846f188027a4e208a65b5af",
@@ -1504,5 +1504,13 @@
     "L-8666-1993:art:126": "5fd1c7e7a3f44f20d3b4f4309727d24ad593b0deca1b75dd57bca96c2ae92baf"
   },
   "ausentes_na_extracao": [],
-  "eventos": []
+  "eventos": [
+    {
+      "chave": "L-10406-2002:art:206",
+      "tipo": "diferenca_textual",
+      "detectado_em": "2026-12-15T07:57:51.416708+00:00",
+      "revisao": "pendente",
+      "fonte": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    }
+  ]
 }
