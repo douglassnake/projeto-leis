@@ -38,14 +38,11 @@
     }
   ],
   "falhas": [],
-  "consultado_em": "2026-12-16T19:29:41.792745+00:00",
+  "consultado_em": "2026-12-17T15:52:03.890632+00:00",
   "tipo": "descoberta_de_referencias",
   "aviso": "Links descobertos não comprovam publicação, ementa, texto integral ou vigência.",
   "total": 1616,
-  "novos_desde_ultima_consulta": [
-    "L-15587-2026",
-    "L-15588-2026"
-  ],
+  "novos_desde_ultima_consulta": [],
   "leis": [
     {
       "id": "L-15588-2026",
