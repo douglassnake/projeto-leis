@@ -34,16 +34,25 @@
     {
       "ano": 2026,
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm",
-      "registros": 267
+      "registros": 268
     }
   ],
   "falhas": [],
-  "consultado_em": "2026-12-17T15:52:03.890632+00:00",
+  "consultado_em": "2026-12-18T15:49:01.949809+00:00",
   "tipo": "descoberta_de_referencias",
   "aviso": "Links descobertos não comprovam publicação, ementa, texto integral ou vigência.",
-  "total": 1616,
-  "novos_desde_ultima_consulta": [],
+  "total": 1617,
+  "novos_desde_ultima_consulta": [
+    "L-15589-2026"
+  ],
   "leis": [
+    {
+      "id": "L-15589-2026",
+      "numero": 15589,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15589.htm",
+      "rotulo": "Lei nº 15.589"
+    },
     {
       "id": "L-15588-2026",
       "numero": 15588,
