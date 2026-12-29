@@ -34,16 +34,153 @@
     {
       "ano": 2026,
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm",
-      "registros": 277
+      "registros": 294
     }
   ],
   "falhas": [],
-  "consultado_em": "2026-12-28T20:06:53.366741+00:00",
+  "consultado_em": "2026-12-29T17:21:00.465384+00:00",
   "tipo": "descoberta_de_referencias",
   "aviso": "Links descobertos não comprovam publicação, ementa, texto integral ou vigência.",
-  "total": 1626,
-  "novos_desde_ultima_consulta": [],
+  "total": 1643,
+  "novos_desde_ultima_consulta": [
+    "L-15599-2026",
+    "L-15600-2026",
+    "L-15601-2026",
+    "L-15602-2026",
+    "L-15603-2026",
+    "L-15604-2026",
+    "L-15605-2026",
+    "L-15606-2026",
+    "L-15607-2026",
+    "L-15608-2026",
+    "L-15609-2026",
+    "L-15610-2026",
+    "L-15611-2026",
+    "L-15612-2026",
+    "L-15613-2026",
+    "L-15614-2026",
+    "L-15615-2026"
+  ],
   "leis": [
+    {
+      "id": "L-15615-2026",
+      "numero": 15615,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15615.htm",
+      "rotulo": "Lei nº 15.615"
+    },
+    {
+      "id": "L-15614-2026",
+      "numero": 15614,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15614.htm",
+      "rotulo": "Lei nº 15.614"
+    },
+    {
+      "id": "L-15613-2026",
+      "numero": 15613,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15613.htm",
+      "rotulo": "Lei nº 15.613"
+    },
+    {
+      "id": "L-15612-2026",
+      "numero": 15612,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15612.htm",
+      "rotulo": "Lei nº 15.612"
+    },
+    {
+      "id": "L-15611-2026",
+      "numero": 15611,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15611.htm",
+      "rotulo": "Lei nº 15.611"
+    },
+    {
+      "id": "L-15610-2026",
+      "numero": 15610,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15610.htm",
+      "rotulo": "Lei nº 15.610"
+    },
+    {
+      "id": "L-15609-2026",
+      "numero": 15609,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15609.htm",
+      "rotulo": "Lei nº 15.609"
+    },
+    {
+      "id": "L-15608-2026",
+      "numero": 15608,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15608.htm",
+      "rotulo": "Lei nº 15.608"
+    },
+    {
+      "id": "L-15607-2026",
+      "numero": 15607,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15607.htm",
+      "rotulo": "Lei nº 15.607"
+    },
+    {
+      "id": "L-15606-2026",
+      "numero": 15606,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15606.htm",
+      "rotulo": "Lei nº 15.606"
+    },
+    {
+      "id": "L-15605-2026",
+      "numero": 15605,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15605.htm",
+      "rotulo": "Lei nº 15.605"
+    },
+    {
+      "id": "L-15604-2026",
+      "numero": 15604,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15604.htm",
+      "rotulo": "Lei nº 15.604"
+    },
+    {
+      "id": "L-15603-2026",
+      "numero": 15603,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15603.htm",
+      "rotulo": "Lei nº 15.603"
+    },
+    {
+      "id": "L-15602-2026",
+      "numero": 15602,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15602.htm",
+      "rotulo": "Lei nº 15.602"
+    },
+    {
+      "id": "L-15601-2026",
+      "numero": 15601,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15601.htm",
+      "rotulo": "Lei nº 15.601"
+    },
+    {
+      "id": "L-15600-2026",
+      "numero": 15600,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15600.htm",
+      "rotulo": "Lei nº 15.600"
+    },
+    {
+      "id": "L-15599-2026",
+      "numero": 15599,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15599.htm",
+      "rotulo": "Lei nº 15.599"
+    },
     {
       "id": "L-15598-2026",
       "numero": 15598,
