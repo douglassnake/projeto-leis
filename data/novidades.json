@@ -34,23 +34,25 @@
     {
       "ano": 2026,
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm",
-      "registros": 300
+      "registros": 301
     }
   ],
   "falhas": [],
-  "consultado_em": "2026-12-30T17:05:09.570477+00:00",
+  "consultado_em": "2026-12-31T17:17:07.547725+00:00",
   "tipo": "descoberta_de_referencias",
   "aviso": "Links descobertos não comprovam publicação, ementa, texto integral ou vigência.",
-  "total": 1649,
+  "total": 1650,
   "novos_desde_ultima_consulta": [
-    "L-15616-2026",
-    "L-15617-2026",
-    "L-15618-2026",
-    "L-15619-2026",
-    "L-15620-2026",
-    "L-15621-2026"
+    "L-15622-2026"
   ],
   "leis": [
+    {
+      "id": "L-15622-2026",
+      "numero": 15622,
+      "ano": 2026,
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15622.htm",
+      "rotulo": "Lei nº 15.622"
+    },
     {
       "id": "L-15621-2026",
       "numero": 15621,
